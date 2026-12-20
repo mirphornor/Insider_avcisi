@@ -9,7 +9,7 @@ from datetime import datetime, timedelta, timezone
 import requests
 
 SEC_HEADERS = {
-    "User-Agent": "BorsaPaneliInsider/1.2 (kosarsafatih@gmail.com)",
+    "User-Agent": "BorsaPaneliInsider/1.2 (contact@example.com)",
     "Accept": "application/json,text/xml,*/*",
     "Accept-Encoding": "gzip, deflate",
 }
